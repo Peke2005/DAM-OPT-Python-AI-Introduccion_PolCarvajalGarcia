@@ -1,0 +1,15 @@
+nombre_empleado;dia;hora_entrada;hora_salida
+Ana;Lunes;8;16
+Ana;Martes;8;17
+Ana;Viernes;9;15
+Luis;Lunes;7;15
+Luis;Miercoles;10;18
+Luis;Viernes;9;17
+Maria;Martes;11;19
+Maria;Jueves;8;14
+Maria;Sabado;9;13
+Maria;Domingo;10;14
+Elena;Lunes;12;20
+Elena;Jueves;12;18
+Carlos;Sabado;7;13
+Jorge;Domingo;6;12

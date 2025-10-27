@@ -1,0 +1,5 @@
+venta_id,evento_id,cliente_id,cantidad,fecha_compra
+V001,E001,C001,2,2024-09-01
+V002,E003,C002,1,2024-08-15
+V003,E001,C003,3,2024-09-20
+V004,E002,C001,1,2024-10-05
